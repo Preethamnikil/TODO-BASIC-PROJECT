@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>To-Do List App</title>
+
+    <link rel="stylesheet" href="todo.css">
+
+    <script src="todo.js" defer></script>
+
+</head>
+
+<body>
+
+    <div class="card">
+
+        <!-- HEADER -->
+        <div class="header">
+
+            <h1>Manage Your Daily Tasks</h1>
+
+            <!-- DATE & TIME -->
+            <div class="date-time">         
+
+                <p>Monday, 15 May 2026</p>
+
+                <span>10:45 AM</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- TASK COUNTER -->
+        <div class="task-counter">
+
+            <div class="counter-box">
+
+                <h3>Total</h3>
+
+                <p id="totalTasks">0</p>
+
+            </div>
+
+            <div class="counter-box">
+
+                <h3>Completed</h3>
+
+                <p id="completedTasks">0</p>
+
+            </div>
+
+            <div class="counter-box">
+
+                <h3>Pending</h3>
+
+                <p id="pendingTasks">0</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- INPUT SECTION -->
+        <div class="container1">
+
+            <!-- TASK INPUT -->
+            <input type="text"
+                   id="taskInput"
+                   placeholder="Enter your task">
+
+            <!-- PRIORITY -->
+            <select id="priority">
+
+                <option value="low">Low</option>
+
+                <option value="medium">Medium</option>
+
+                <option value="high">High</option>
+
+            </select>
+
+            <!-- DUE DATE -->
+            <input type="date" id="dueDate">
+
+        </div>
+
+
+        <!-- BUTTON SECTION -->
+        <div class="button-section">
+
+            <button id="addTaskBtn">
+                Add Task
+            </button>
+
+            <button id="clearTasksBtn">
+                Clear All
+            </button>
+
+        </div>
+
+
+        <!-- FILTERS -->
+        <div class="container2">
+
+            <h2>Filter Tasks</h2>
+
+            <input type="radio"
+                   name="filter"
+                   value="all"
+                   checked>
+
+            <label>All</label>
+
+            <input type="radio"
+                   name="filter"
+                   value="pending">
+
+            <label>Pending</label>
+
+            <input type="radio"
+                   name="filter"
+                   value="completed">
+
+            <label>Completed</label>
+
+        </div>
+
+
+       
+
+
+        <!-- EMPTY STATE -->
+        <div class="empty-state">
+
+           
+
+            <p>Start by adding your first task</p>
+
+        </div>
+
+
+        <!-- TASK LIST -->
+        <div class="task-list" id="taskList">
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
